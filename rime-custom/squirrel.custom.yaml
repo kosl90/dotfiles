@@ -60,3 +60,5 @@ patch:
       ascii_mode: true
     com.raycast.macos:
       ascii_mode: true
+    com.superlogical.rex:
+      ascii_mode: true
