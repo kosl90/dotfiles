@@ -9,3 +9,7 @@ npm-debug.log
 *.jar
 *.sw[op]
 *.[oa]
+
+**/.claude/settings.local.json
+
+**/.kscc/settings.local.json
