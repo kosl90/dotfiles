@@ -23,14 +23,14 @@ if [[ "$USE_PROMPT" = "pure" ]]; then
     # echo start pure prompt: $(($end_time/1000000 - $start_time / 1000000))ms
 fi
 
-if which starship >& /dev/null; then
-  if [[ "$USE_PROMPT" = "starship" ]]; then
+if [[ "$USE_PROMPT" = "starship" ]]; then
+  if which starship >& /dev/null; then
       # start_time=$(date +"%N")
       eval "$(starship init zsh)"
       # end_time=$(date +"%N")
       # echo start starship prompt: $(($end_time / 1000000 - $start_time / 1000000))ms
+  else
+    echo "please install starship first"
   fi
-else
-  echo "please install starship first"
 fi
 
